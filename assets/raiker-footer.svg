@@ -14,5 +14,5 @@
   <rect width="900" height="72" rx="10" fill="url(#raiker-footer-bg)" stroke="#123D28" stroke-width="1"/>
   <line x1="80" y1="1" x2="820" y2="1" stroke="url(#raiker-pulse-line)" stroke-width="1.5"/>
   <text x="450" y="34" text-anchor="middle" fill="#95D5B2" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500" letter-spacing="1.2">SHASHANK N RAIKER  •  SYSTEMS, AI &amp; FULL-STACK ENGINEERING</text>
-  <text x="450" y="53" text-anchor="middle" fill="#52B788" font-family="Consolas, 'Courier New', monospace" font-size="11" opacity="0.85">github.com/raikerrr  |  raiker-portfolio.vercel.app</text>
+  <text x="450" y="53" text-anchor="middle" fill="#52B788" font-family="Consolas, 'Courier New', monospace" font-size="11" opacity="0.85">github.com/raikerrr  |  raiker.vercel.app</text>
 </svg>

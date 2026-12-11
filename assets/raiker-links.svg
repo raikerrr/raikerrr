@@ -21,7 +21,7 @@
     <rect width="198" height="48" rx="9" fill="url(#link-pill-bg)" stroke="#1E6642" stroke-width="1.2"/>
     <circle cx="24" cy="24" r="4" fill="#52B788"/>
     <text x="40" y="22" fill="#EBF7F0" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="700">Live Portfolio</text>
-    <text x="40" y="37" fill="#52B788" font-family="Consolas, monospace" font-size="10.5">raiker-portfolio.vercel</text>
+    <text x="40" y="37" fill="#52B788" font-family="Consolas, monospace" font-size="10.5">raiker.vercel.app</text>
   </g>
 
   <!-- Pill 3: LinkedIn -->
