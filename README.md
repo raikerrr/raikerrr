@@ -47,7 +47,7 @@ I am a **Computer Science & Design graduate (2026, 8.8 CGPA)** based in Bengalur
 ### GitHub Activity & Contributions
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=raikerrr&bg_color=05110B&color=95D5B2&line=52B788&point=EBF7F0&area=true&area_color=123D28&hide_border=true" alt="Shashank N Raiker GitHub Contribution Graph" width="100%" />
+  <img src="https://raw.githubusercontent.com/raikerrr/raikerrr/output/github-contribution-grid-snake-dark.svg" alt="Shashank N Raiker Contribution Activity" width="100%" />
 </div>
 
 ---
