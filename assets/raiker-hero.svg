@@ -1,0 +1,58 @@
+﻿<svg width="100%" height="260" viewBox="0 0 900 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="raiker-bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05110B"/>
+      <stop offset="55%" stop-color="#0A1F14"/>
+      <stop offset="100%" stop-color="#123D28"/>
+    </linearGradient>
+    <radialGradient id="raiker-glow-orb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1E6642" stop-opacity="0.55"/>
+      <stop offset="65%" stop-color="#123D28" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#05110B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="raiker-line-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#123D28" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#52B788" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#95D5B2" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#123D28" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="raiker-tech-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#52B788" stroke-width="0.5" stroke-opacity="0.12"/>
+      <circle cx="0" cy="0" r="1" fill="#95D5B2" fill-opacity="0.22"/>
+    </pattern>
+    <filter id="raiker-soft-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="900" height="260" rx="14" fill="url(#raiker-bg-grad)" stroke="#1E6642" stroke-width="1.2"/>
+  <rect width="900" height="260" rx="14" fill="url(#raiker-tech-grid)"/>
+  <circle cx="720" cy="110" r="190" fill="url(#raiker-glow-orb)">
+    <animate attributeName="cx" values="720;660;720" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="110;145;110" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <g transform="translate(745, 130)">
+    <circle r="76" stroke="#52B788" stroke-width="0.8" stroke-opacity="0.25" stroke-dasharray="4 6"/>
+    <circle r="52" stroke="#95D5B2" stroke-width="0.8" stroke-opacity="0.35"/>
+    <circle r="24" fill="#123D28" fill-opacity="0.5" stroke="#52B788" stroke-width="1"/>
+    <circle r="4" fill="#EBF7F0"/>
+    <g>
+      <circle cx="52" cy="0" r="3.5" fill="#95D5B2" filter="url(#raiker-soft-glow)"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="18s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <circle cx="-76" cy="0" r="2.5" fill="#52B788"/>
+      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="26s" repeatCount="indefinite"/>
+    </g>
+  </g>
+  <text x="48" y="64" fill="#52B788" font-family="'Segoe UI', Inter, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="3">BENGALURU, IN  •  BE CS &amp; DESIGN (2026)</text>
+  <text x="48" y="116" fill="#EBF7F0" font-family="'Segoe UI', Inter, -apple-system, sans-serif" font-size="38" font-weight="700" letter-spacing="0.5">Shashank N Raiker</text>
+  <text x="48" y="152" fill="#95D5B2" font-family="'Segoe UI', Inter, -apple-system, sans-serif" font-size="16" font-weight="400" letter-spacing="0.6">Full-Stack Software Engineer  |  AI &amp; RAG Systems Builder  |  Data Analyst</text>
+  <path d="M 48 176 L 560 176" stroke="url(#raiker-line-grad)" stroke-width="2.2" stroke-linecap="round" filter="url(#raiker-soft-glow)" stroke-dasharray="512" stroke-dashoffset="0">
+    <animate attributeName="stroke-dashoffset" from="512" to="0" dur="1.6s" fill="freeze"/>
+  </path>
+  <text x="48" y="212" fill="#52B788" font-family="Consolas, 'Courier New', monospace" font-size="12.5" letter-spacing="0.4">&gt; Building multi-tenant RAG architectures, scalable MERN backends &amp; cross-platform apps.</text>
+</svg>

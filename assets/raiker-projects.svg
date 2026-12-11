@@ -1,0 +1,60 @@
+﻿<svg width="100%" height="360" viewBox="0 0 900 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="proj-card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A1F14"/>
+      <stop offset="100%" stop-color="#05110B"/>
+    </linearGradient>
+    <linearGradient id="proj-header-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#123D28" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0A1F14" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(0, 0)">
+    <rect width="438" height="170" rx="12" fill="url(#proj-card-bg)" stroke="#1E6642" stroke-width="1.2"/>
+    <path d="M 1 13 Q 1 1 13 1 L 425 1 Q 437 1 437 13 L 437 38 L 1 38 Z" fill="url(#proj-header-bar)"/>
+    <circle cx="22" cy="20" r="4" fill="#95D5B2"><animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/></circle>
+    <text x="36" y="24" fill="#EBF7F0" font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700">CortexRAG (Enterprise RAG SaaS)</text>
+    <text x="418" y="24" text-anchor="end" fill="#52B788" font-family="Consolas, monospace" font-size="11">LIVE</text>
+    <text x="20" y="64" fill="#95D5B2" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5">Multi-tenant RAG platform with async PDF ingestion,</text>
+    <text x="20" y="83" fill="#95D5B2" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5">768-dim vector search, Redis semantic caching &amp; SSE.</text>
+    <rect x="20" y="128" width="76" height="22" rx="6" fill="#123D28" stroke="#1E6642" stroke-width="0.8"/><text x="58" y="143" text-anchor="middle" fill="#EBF7F0" font-family="Consolas, monospace" font-size="10.5">TypeScript</text>
+    <rect x="104" y="128" width="96" height="22" rx="6" fill="#123D28" stroke="#1E6642" stroke-width="0.8"/><text x="152" y="143" text-anchor="middle" fill="#EBF7F0" font-family="Consolas, monospace" font-size="10.5">MongoDB Vector</text>
+    <rect x="208" y="128" width="92" height="22" rx="6" fill="#123D28" stroke="#1E6642" stroke-width="0.8"/><text x="254" y="143" text-anchor="middle" fill="#EBF7F0" font-family="Consolas, monospace" font-size="10.5">Redis/BullMQ</text>
+  </g>
+  <g transform="translate(462, 0)">
+    <rect width="438" height="170" rx="12" fill="url(#proj-card-bg)" stroke="#1E6642" stroke-width="1.2"/>
+    <path d="M 1 13 Q 1 1 13 1 L 425 1 Q 437 1 437 13 L 437 38 L 1 38 Z" fill="url(#proj-header-bar)"/>
+    <circle cx="22" cy="20" r="4" fill="#52B788"/>
+    <text x="36" y="24" fill="#EBF7F0" font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700">ScenicStops Mobile App</text>
+    <text x="418" y="24" text-anchor="end" fill="#52B788" font-family="Consolas, monospace" font-size="11">MOBILE</text>
+    <text x="20" y="64" fill="#95D5B2" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5">AI-powered travel discovery app surfacing scenic</text>
+    <text x="20" y="83" fill="#95D5B2" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5">route stops with real-time map &amp; location context.</text>
+    <rect x="20" y="128" width="88" height="22" rx="6" fill="#123D28" stroke="#1E6642" stroke-width="0.8"/><text x="64" y="143" text-anchor="middle" fill="#EBF7F0" font-family="Consolas, monospace" font-size="10.5">React Native</text>
+    <rect x="116" y="128" width="68" height="22" rx="6" fill="#123D28" stroke="#1E6642" stroke-width="0.8"/><text x="150" y="143" text-anchor="middle" fill="#EBF7F0" font-family="Consolas, monospace" font-size="10.5">Firebase</text>
+    <rect x="192" y="128" width="102" height="22" rx="6" fill="#123D28" stroke="#1E6642" stroke-width="0.8"/><text x="243" y="143" text-anchor="middle" fill="#EBF7F0" font-family="Consolas, monospace" font-size="10.5">Google Maps API</text>
+  </g>
+  <g transform="translate(0, 190)">
+    <rect width="438" height="170" rx="12" fill="url(#proj-card-bg)" stroke="#1E6642" stroke-width="1.2"/>
+    <path d="M 1 13 Q 1 1 13 1 L 425 1 Q 437 1 437 13 L 437 38 L 1 38 Z" fill="url(#proj-header-bar)"/>
+    <circle cx="22" cy="20" r="4" fill="#52B788"/>
+    <text x="36" y="24" fill="#EBF7F0" font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700">Learning Management System (LMS)</text>
+    <text x="418" y="24" text-anchor="end" fill="#52B788" font-family="Consolas, monospace" font-size="11">INTERNSHIP</text>
+    <text x="20" y="64" fill="#95D5B2" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5">Engineered RESTful APIs, MongoDB schemas &amp; full-stack</text>
+    <text x="20" y="83" fill="#95D5B2" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5">course modules at Festiva Moments.</text>
+    <rect x="20" y="128" width="66" height="22" rx="6" fill="#123D28" stroke="#1E6642" stroke-width="0.8"/><text x="53" y="143" text-anchor="middle" fill="#EBF7F0" font-family="Consolas, monospace" font-size="10.5">MongoDB</text>
+    <rect x="94" y="128" width="66" height="22" rx="6" fill="#123D28" stroke="#1E6642" stroke-width="0.8"/><text x="127" y="143" text-anchor="middle" fill="#EBF7F0" font-family="Consolas, monospace" font-size="10.5">Express</text>
+    <rect x="168" y="128" width="76" height="22" rx="6" fill="#123D28" stroke="#1E6642" stroke-width="0.8"/><text x="206" y="143" text-anchor="middle" fill="#EBF7F0" font-family="Consolas, monospace" font-size="10.5">React/Node</text>
+  </g>
+  <g transform="translate(462, 190)">
+    <rect width="438" height="170" rx="12" fill="url(#proj-card-bg)" stroke="#1E6642" stroke-width="1.2"/>
+    <path d="M 1 13 Q 1 1 13 1 L 425 1 Q 437 1 437 13 L 437 38 L 1 38 Z" fill="url(#proj-header-bar)"/>
+    <circle cx="22" cy="20" r="4" fill="#95D5B2"><animate attributeName="opacity" values="1;0.3;1" dur="3s" repeatCount="indefinite"/></circle>
+    <text x="36" y="24" fill="#EBF7F0" font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700">Developer Portfolio &amp; Architecture</text>
+    <text x="418" y="24" text-anchor="end" fill="#52B788" font-family="Consolas, monospace" font-size="11">VERCEL</text>
+    <text x="20" y="64" fill="#95D5B2" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5">Interactive personal portfolio showcasing system</text>
+    <text x="20" y="83" fill="#95D5B2" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5">builds, credentials &amp; EmailJS contact workflows.</text>
+    <rect x="20" y="128" width="76" height="22" rx="6" fill="#123D28" stroke="#1E6642" stroke-width="0.8"/><text x="58" y="143" text-anchor="middle" fill="#EBF7F0" font-family="Consolas, monospace" font-size="10.5">React/Vite</text>
+    <rect x="104" y="128" width="84" height="22" rx="6" fill="#123D28" stroke="#1E6642" stroke-width="0.8"/><text x="146" y="143" text-anchor="middle" fill="#EBF7F0" font-family="Consolas, monospace" font-size="10.5">Tailwind CSS</text>
+    <rect x="196" y="128" width="64" height="22" rx="6" fill="#123D28" stroke="#1E6642" stroke-width="0.8"/><text x="228" y="143" text-anchor="middle" fill="#EBF7F0" font-family="Consolas, monospace" font-size="10.5">EmailJS</text>
+  </g>
+</svg>
