@@ -126,9 +126,6 @@
     <img src="./assets/raiker-leetcode.svg" alt="Shashank N Raiker LeetCode Profile" width="100%" />
   </a>
 </div>
-<p align="center">
-  <a href="https://leetcode.com/u/raikerrr25/"><img src="https://img.shields.io/badge/LeetCode-u%2Fraikerrr25-0B112B?style=for-the-badge&logo=leetcode&logoColor=C084FC&color=4C1D95" alt="LeetCode Profile" /></a>
-</p>
 
 <div align="center">
   <img src="./assets/raiker-divider.svg" alt="" width="100%" />
