@@ -122,7 +122,9 @@
 ### GitHub Activity & Contributions
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/raikerrr/raikerrr/output/github-contribution-grid-snake-dark.svg?v=4" alt="Shashank N Raiker Contribution Activity" width="100%" />
+  <img src="./assets/raiker-activity-header.svg" alt="Live Contribution Matrix" width="100%" />
+  <br/>
+  <img src="https://raw.githubusercontent.com/raikerrr/raikerrr/output/github-contribution-grid-snake-dark.svg?v=5" alt="Shashank N Raiker Contribution Activity" width="100%" />
 </div>
 
 <br/>
