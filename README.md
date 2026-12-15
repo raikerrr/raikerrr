@@ -122,10 +122,10 @@
 ### Algorithmic Problem Solving (Live LeetCode)
 
 <div align="center">
-  <a href="https://leetcode.com/u/raikerrr/">
+  <a href="https://leetcode.com/u/raikerrr25/">
     <img src="./assets/raiker-leetcode-header.svg" alt="Real-Time LeetCode Telemetry" width="100%" />
     <br/><br/>
-    <img src="https://leetcard.jacoblin.cool/raikerrr?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=1&radius=12" alt="Shashank N Raiker Live LeetCode Stats" width="88%" />
+    <img src="https://leetcard.jacoblin.cool/raikerrr25?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=1&radius=12" alt="Shashank N Raiker Live LeetCode Stats" width="88%" />
   </a>
 </div>
 
