@@ -1,0 +1,58 @@
+<svg width="100%" height="235" viewBox="0 0 900 235" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="rag-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050F0B"/>
+      <stop offset="60%" stop-color="#081611"/>
+      <stop offset="100%" stop-color="#0D261D"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="235" rx="14" fill="url(#rag-bg)" stroke="#10B981" stroke-width="1.4"/>
+  <rect x="0" y="0" width="6" height="235" rx="3" fill="#10B981"/>
+
+  <!-- Header -->
+  <circle cx="32" cy="30" r="5" fill="#34D399"><animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/></circle>
+  <text x="48" y="35" fill="#ECFDF5" font-family="'Segoe UI', Inter, sans-serif" font-size="18" font-weight="800">01. CortexRAG — Multi-Tenant Enterprise RAG SaaS</text>
+  <rect x="710" y="17" width="166" height="24" rx="12" fill="#0D261D" stroke="#F59E0B" stroke-width="1"/>
+  <text x="793" y="33" text-anchor="middle" fill="#F59E0B" font-family="Consolas, monospace" font-size="10.5" font-weight="700">ENTERPRISE AI SAAS</text>
+
+  <text x="32" y="64" fill="#A7F3D0" font-family="'Segoe UI', Inter, sans-serif" font-size="13">
+    Production document intelligence platform with tenant-isolated knowledge bases, background PDF chunking,
+  </text>
+  <text x="32" y="83" fill="#A7F3D0" font-family="'Segoe UI', Inter, sans-serif" font-size="13">
+    768-dimension vector similarity search, Redis semantic caching (0.94 threshold), and live SSE [Source] citations.
+  </text>
+
+  <!-- Live Pipeline Visual -->
+  <rect x="32" y="102" width="172" height="58" rx="8" fill="#030806" stroke="#14533C" stroke-width="1.1"/>
+  <text x="118" y="126" text-anchor="middle" fill="#ECFDF5" font-family="'Segoe UI', Inter, sans-serif" font-size="12" font-weight="700">PDF Upload &amp; S3</text>
+  <text x="118" y="145" text-anchor="middle" fill="#34D399" font-family="Consolas, monospace" font-size="10.5">800-char chunks</text>
+
+  <line x1="204" y1="131" x2="254" y2="131" stroke="#10B981" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <circle cx="229" cy="131" r="3.5" fill="#F59E0B"><animate attributeName="cx" values="207;251;207" dur="2.2s" repeatCount="indefinite"/></circle>
+
+  <rect x="254" y="102" width="182" height="58" rx="8" fill="#030806" stroke="#14533C" stroke-width="1.1"/>
+  <text x="345" y="126" text-anchor="middle" fill="#ECFDF5" font-family="'Segoe UI', Inter, sans-serif" font-size="12" font-weight="700">BullMQ + Redis Cache</text>
+  <text x="345" y="145" text-anchor="middle" fill="#34D399" font-family="Consolas, monospace" font-size="10.5">Async Worker Queue</text>
+
+  <line x1="436" y1="131" x2="486" y2="131" stroke="#10B981" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <circle cx="461" cy="131" r="3.5" fill="#F59E0B"><animate attributeName="cx" values="439;483;439" dur="2.2s" repeatCount="indefinite"/></circle>
+
+  <rect x="486" y="102" width="186" height="58" rx="8" fill="#030806" stroke="#14533C" stroke-width="1.1"/>
+  <text x="579" y="126" text-anchor="middle" fill="#ECFDF5" font-family="'Segoe UI', Inter, sans-serif" font-size="12" font-weight="700">MongoDB $vectorSearch</text>
+  <text x="579" y="145" text-anchor="middle" fill="#34D399" font-family="Consolas, monospace" font-size="10.5">768-Dim Embeddings</text>
+
+  <line x1="672" y1="131" x2="718" y2="131" stroke="#10B981" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <circle cx="695" cy="131" r="3.5" fill="#F59E0B"><animate attributeName="cx" values="675;715;675" dur="2.2s" repeatCount="indefinite"/></circle>
+
+  <rect x="718" y="102" width="154" height="58" rx="8" fill="#0D261D" stroke="#34D399" stroke-width="1.2"/>
+  <text x="795" y="126" text-anchor="middle" fill="#ECFDF5" font-family="'Segoe UI', Inter, sans-serif" font-size="12" font-weight="700">SSE Stream UI</text>
+  <text x="795" y="145" text-anchor="middle" fill="#F59E0B" font-family="Consolas, monospace" font-size="10.5">Cited Answers</text>
+
+  <!-- Tech Pills & URL -->
+  <rect x="32" y="180" width="84" height="24" rx="6" fill="#0D261D" stroke="#14533C"/><text x="74" y="196" text-anchor="middle" fill="#ECFDF5" font-family="Consolas, monospace" font-size="11">TypeScript</text>
+  <rect x="124" y="180" width="76" height="24" rx="6" fill="#0D261D" stroke="#14533C"/><text x="162" y="196" text-anchor="middle" fill="#ECFDF5" font-family="Consolas, monospace" font-size="11">Next.js</text>
+  <rect x="208" y="180" width="76" height="24" rx="6" fill="#0D261D" stroke="#14533C"/><text x="246" y="196" text-anchor="middle" fill="#ECFDF5" font-family="Consolas, monospace" font-size="11">Node.js</text>
+  <rect x="292" y="180" width="106" height="24" rx="6" fill="#0D261D" stroke="#14533C"/><text x="345" y="196" text-anchor="middle" fill="#ECFDF5" font-family="Consolas, monospace" font-size="11">MongoDB Atlas</text>
+  <rect x="406" y="180" width="98" height="24" rx="6" fill="#0D261D" stroke="#14533C"/><text x="455" y="196" text-anchor="middle" fill="#ECFDF5" font-family="Consolas, monospace" font-size="11">Redis/BullMQ</text>
+  <text x="872" y="196" text-anchor="end" fill="#34D399" font-family="Consolas, monospace" font-size="11.5">enterprise-rag-saas.vercel.app ↗</text>
+</svg>

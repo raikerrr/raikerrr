@@ -1,0 +1,38 @@
+<svg width="100%" height="168" viewBox="0 0 900 168" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="li-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06131C"/>
+      <stop offset="55%" stop-color="#081C28"/>
+      <stop offset="100%" stop-color="#081611"/>
+    </linearGradient>
+    <linearGradient id="li-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A66C2"/>
+      <stop offset="60%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="168" rx="14" fill="url(#li-bg)" stroke="#1D4ED8" stroke-width="1.3"/>
+  <rect x="0" y="0" width="6" height="168" rx="3" fill="url(#li-accent)"/>
+
+  <!-- LinkedIn Badge Icon -->
+  <rect x="28" y="24" width="44" height="44" rx="10" fill="#0A66C2"/>
+  <text x="50" y="54" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', Inter, sans-serif" font-size="24" font-weight="800">in</text>
+
+  <text x="86" y="42" fill="#F0F9FF" font-family="'Segoe UI', Inter, sans-serif" font-size="18" font-weight="700">Shashank N Raiker</text>
+  <text x="256" y="42" fill="#38BDF8" font-family="Consolas, monospace" font-size="12">•  linkedin.com/in/raikerrr</text>
+  <text x="86" y="63" fill="#7DD3FC" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5">Bengaluru, Karnataka, India  •  Atria Institute of Technology  •  Festiva Moments</text>
+
+  <!-- CTA Pill -->
+  <rect x="706" y="24" width="168" height="36" rx="18" fill="#0A66C2" stroke="#38BDF8" stroke-width="1"/>
+  <text x="790" y="47" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="700">Connect on LinkedIn ↗</text>
+
+  <!-- Recruiter Headline Box -->
+  <rect x="28" y="84" width="846" height="62" rx="9" fill="#040D14" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="44" y="108" fill="#E0F2FE" font-family="'Segoe UI', Inter, sans-serif" font-size="12.8" font-weight="600">
+    Software Engineer | Full-Stack Developer (MERN, TypeScript, Next.js) | AI &amp; RAG Systems (Redis, BullMQ, Vector Search)
+  </text>
+  <text x="44" y="130" fill="#34D399" font-family="Consolas, monospace" font-size="12">
+    Java • Python • SQL  |  Ex-MERN Intern @ Festiva Moments  |  BE CS '26 (8.8 CGPA)
+  </text>
+</svg>

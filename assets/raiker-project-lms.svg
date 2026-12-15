@@ -1,0 +1,44 @@
+<svg width="100%" height="230" viewBox="0 0 900 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lms-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050F0B"/>
+      <stop offset="60%" stop-color="#081611"/>
+      <stop offset="100%" stop-color="#0D261D"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="230" rx="14" fill="url(#lms-bg)" stroke="#14533C" stroke-width="1.4"/>
+  <rect x="0" y="0" width="6" height="230" rx="3" fill="#F59E0B"/>
+
+  <circle cx="32" cy="30" r="5" fill="#F59E0B"/>
+  <text x="48" y="35" fill="#ECFDF5" font-family="'Segoe UI', Inter, sans-serif" font-size="18" font-weight="800">02. Full-Stack Learning Management System (LMS-PROJECT)</text>
+  <rect x="720" y="17" width="156" height="24" rx="12" fill="#0D261D" stroke="#10B981" stroke-width="1"/>
+  <text x="798" y="33" text-anchor="middle" fill="#34D399" font-family="Consolas, monospace" font-size="10.5" font-weight="700">MERN + OAUTH 2.0</text>
+
+  <text x="32" y="64" fill="#A7F3D0" font-family="'Segoe UI', Inter, sans-serif" font-size="13">
+    End-to-end educational platform supporting Google OAuth authentication, dual Admin/Student dashboards,
+  </text>
+  <text x="32" y="83" fill="#A7F3D0" font-family="'Segoe UI', Inter, sans-serif" font-size="13">
+    embedded YouTube lecture modules, internship &amp; task tracking, evaluation marks, and cloud submissions.
+  </text>
+
+  <!-- 3 Feature Cards Inside LMS -->
+  <rect x="32" y="102" width="266" height="56" rx="8" fill="#030806" stroke="#14533C"/>
+  <text x="48" y="125" fill="#F59E0B" font-family="Consolas, monospace" font-size="11" font-weight="700">ADMIN &amp; ORG PORTAL</text>
+  <text x="48" y="144" fill="#ECFDF5" font-family="'Segoe UI', Inter, sans-serif" font-size="12">Course, task &amp; evaluation control</text>
+
+  <rect x="316" y="102" width="268" height="56" rx="8" fill="#030806" stroke="#14533C"/>
+  <text x="332" y="125" fill="#34D399" font-family="Consolas, monospace" font-size="11" font-weight="700">LECTURE &amp; CLOUD HUB</text>
+  <text x="332" y="144" fill="#ECFDF5" font-family="'Segoe UI', Inter, sans-serif" font-size="12">Video lectures &amp; assignment uploads</text>
+
+  <rect x="602" y="102" width="270" height="56" rx="8" fill="#030806" stroke="#14533C"/>
+  <text x="618" y="125" fill="#38BDF8" font-family="Consolas, monospace" font-size="11" font-weight="700">ROLE-BASED SECURITY</text>
+  <text x="618" y="144" fill="#ECFDF5" font-family="'Segoe UI', Inter, sans-serif" font-size="12">Google OAuth + Express REST APIs</text>
+
+  <!-- Tech Pills & URL -->
+  <rect x="32" y="176" width="76" height="24" rx="6" fill="#0D261D" stroke="#14533C"/><text x="70" y="192" text-anchor="middle" fill="#ECFDF5" font-family="Consolas, monospace" font-size="11">MongoDB</text>
+  <rect x="116" y="176" width="86" height="24" rx="6" fill="#0D261D" stroke="#14533C"/><text x="159" y="192" text-anchor="middle" fill="#ECFDF5" font-family="Consolas, monospace" font-size="11">Express.js</text>
+  <rect x="210" y="176" width="84" height="24" rx="6" fill="#0D261D" stroke="#14533C"/><text x="252" y="192" text-anchor="middle" fill="#ECFDF5" font-family="Consolas, monospace" font-size="11">React.js</text>
+  <rect x="302" y="176" width="76" height="24" rx="6" fill="#0D261D" stroke="#14533C"/><text x="340" y="192" text-anchor="middle" fill="#ECFDF5" font-family="Consolas, monospace" font-size="11">Node.js</text>
+  <rect x="386" y="176" width="96" height="24" rx="6" fill="#0D261D" stroke="#14533C"/><text x="434" y="192" text-anchor="middle" fill="#ECFDF5" font-family="Consolas, monospace" font-size="11">Google OAuth</text>
+  <text x="872" y="192" text-anchor="end" fill="#34D399" font-family="Consolas, monospace" font-size="11.5">raikerlms.vercel.app ↗</text>
+</svg>
