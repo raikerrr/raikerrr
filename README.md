@@ -124,12 +124,9 @@
 <div align="center">
   <a href="https://leetcode.com/u/raikerrr25/">
     <img src="./assets/raiker-leetcode.svg" alt="Shashank N Raiker LeetCode Profile" width="100%" />
-    <br/><br/>
-    <img src="https://leetcard.jacoblin.cool/raikerrr25?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=0&radius=12&sheets=https://raw.githubusercontent.com/raikerrr/raikerrr/main/assets/leetcode-avatar.css" alt="Shashank N Raiker LeetCode Heatmap" width="58%" />
   </a>
 </div>
 <p align="center">
-  <a href="https://leetcode.com/u/raikerrr25/"><img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&logo=leetcode&logoColor=00D8FF&label=Questions%20Solved&query=%24.totalSolved&url=https%3A%2F%2Fleetcode-stats-api.herokuapp.com%2Fraikerrr25&color=2E377A&labelColor=0B112B" alt="LeetCode Total Questions Solved" /></a>
   <a href="https://leetcode.com/u/raikerrr25/"><img src="https://img.shields.io/badge/LeetCode-u%2Fraikerrr25-0B112B?style=for-the-badge&logo=leetcode&logoColor=C084FC&color=4C1D95" alt="LeetCode Profile" /></a>
 </p>
 
