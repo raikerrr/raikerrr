@@ -37,58 +37,6 @@
   <img src="./assets/raiker-divider.svg" alt="" width="100%" />
 </div>
 
-### Featured Engineering Projects
-
-<div align="center">
-  <a href="https://enterprise-rag-saas.vercel.app/">
-    <img src="./assets/raiker-project-rag.svg" alt="CortexRAG Enterprise RAG SaaS" width="100%" />
-  </a>
-</div>
-<p align="center">
-  <a href="https://enterprise-rag-saas.vercel.app/"><img src="https://img.shields.io/badge/CortexRAG-Live_Deployment-0B112B?style=flat-square&logo=vercel&logoColor=00D8FF&color=1D4ED8" alt="CortexRAG Live" /></a>
-  <a href="https://github.com/raikerrr/enterprise-rag-saas"><img src="https://img.shields.io/badge/CortexRAG-Source_Code-0B112B?style=flat-square&logo=github&logoColor=C084FC&color=2E377A" alt="CortexRAG Repo" /></a>
-</p>
-
-<br/>
-
-<div align="center">
-  <a href="https://raikerlms.vercel.app/">
-    <img src="./assets/raiker-project-lms.svg" alt="Full-Stack Learning Management System" width="100%" />
-  </a>
-</div>
-<p align="center">
-  <a href="https://raikerlms.vercel.app/"><img src="https://img.shields.io/badge/LMS_Project-Live_Deployment-0B112B?style=flat-square&logo=vercel&logoColor=00D8FF&color=4C1D95" alt="LMS Live" /></a>
-  <a href="https://github.com/raikerrr/LMS-PROJECT"><img src="https://img.shields.io/badge/LMS_Project-Source_Code-0B112B?style=flat-square&logo=github&logoColor=C084FC&color=2E377A" alt="LMS Repo" /></a>
-</p>
-
-<br/>
-
-<div align="center">
-  <a href="https://scenic-stops.vercel.app/">
-    <img src="./assets/raiker-project-scenic.svg" alt="ScenicStops AI Route Planner" width="100%" />
-  </a>
-</div>
-<p align="center">
-  <a href="https://scenic-stops.vercel.app/"><img src="https://img.shields.io/badge/ScenicStops-Live_Deployment-0B112B?style=flat-square&logo=vercel&logoColor=00D8FF&color=1D4ED8" alt="ScenicStops Live" /></a>
-  <a href="https://github.com/raikerrr/SCENIC-STOPS"><img src="https://img.shields.io/badge/ScenicStops-Source_Code-0B112B?style=flat-square&logo=github&logoColor=C084FC&color=2E377A" alt="ScenicStops Repo" /></a>
-</p>
-
-<br/>
-
-<div align="center">
-  <a href="https://raiker.vercel.app/">
-    <img src="./assets/raiker-project-portfolio.svg" alt="Developer Portfolio" width="100%" />
-  </a>
-</div>
-<p align="center">
-  <a href="https://raiker.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-0B112B?style=flat-square&logo=vercel&logoColor=00D8FF&color=4C1D95" alt="Portfolio Live" /></a>
-  <a href="https://github.com/raikerrr/raiker-portfolio-main"><img src="https://img.shields.io/badge/Portfolio-Source_Code-0B112B?style=flat-square&logo=github&logoColor=C084FC&color=2E377A" alt="Portfolio Repo" /></a>
-</p>
-
-<div align="center">
-  <img src="./assets/raiker-divider.svg" alt="" width="100%" />
-</div>
-
 ### Experience
 
 <div align="center">
