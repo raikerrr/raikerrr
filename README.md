@@ -125,7 +125,7 @@
   <a href="https://leetcode.com/u/raikerrr25/">
     <img src="./assets/raiker-leetcode-header.svg" alt="Real-Time LeetCode Telemetry" width="100%" />
     <br/><br/>
-    <img src="https://leetcard.jacoblin.cool/raikerrr25?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=1&radius=12" alt="Shashank N Raiker Live LeetCode Stats" width="88%" />
+    <img src="https://leetcard.jacoblin.cool/raikerrr25?theme=dark&font=JetBrains%20Mono&border=0&radius=12&sheets=https://raw.githubusercontent.com/raikerrr/raikerrr/main/assets/leetcode-avatar.css" alt="Shashank N Raiker Live LeetCode Stats" width="66%" />
   </a>
 </div>
 
