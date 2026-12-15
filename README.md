@@ -124,6 +124,8 @@
 <div align="center">
   <a href="https://leetcode.com/u/raikerrr25/">
     <img src="./assets/raiker-leetcode.svg" alt="Shashank N Raiker LeetCode Profile" width="100%" />
+    <br/><br/>
+    <img src="https://leetcard.jacoblin.cool/raikerrr25?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=0&radius=12&sheets=https://raw.githubusercontent.com/raikerrr/raikerrr/main/assets/leetcode-avatar.css" alt="Shashank N Raiker LeetCode Heatmap" width="58%" />
   </a>
 </div>
 <p align="center">

@@ -1,0 +1,12 @@
+svg { background-color: #060A1C !important; border: 1.5px solid #2E377A !important; border-radius: 14px !important; }
+text { fill: #E0F2FE !important; }
+#username-text { fill: #00D8FF !important; }
+#total-solved-text { fill: #C084FC !important; }
+#easy-solved-progress, #easy-solved-count { display: none !important; }
+#medium-solved-progress, #medium-solved-count { display: none !important; }
+#hard-solved-progress, #hard-solved-count { display: none !important; }
+rect[fill="#161b22"], rect[fill="#ebedf0"] { fill: #0B112B !important; }
+rect[fill="#0e4429"], rect[fill="#9be9a8"] { fill: #1D4ED8 !important; }
+rect[fill="#006d32"], rect[fill="#40c463"] { fill: #6366F1 !important; }
+rect[fill="#26a641"], rect[fill="#30a14e"] { fill: #A855F7 !important; }
+rect[fill="#39d353"], rect[fill="#216e39"] { fill: #00D8FF !important; }
