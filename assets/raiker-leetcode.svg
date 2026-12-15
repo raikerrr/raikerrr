@@ -1,0 +1,43 @@
+<svg width="100%" height="148" viewBox="0 0 900 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lc-av-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060A1C"/>
+      <stop offset="55%" stop-color="#0D1433"/>
+      <stop offset="100%" stop-color="#190E36"/>
+    </linearGradient>
+    <linearGradient id="lc-av-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D8FF"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="148" rx="14" fill="url(#lc-av-bg)" stroke="#2E377A" stroke-width="1.4"/>
+  <rect x="0" y="0" width="6" height="148" rx="3" fill="url(#lc-av-accent)"/>
+
+  <!-- Header -->
+  <circle cx="32" cy="30" r="5" fill="#00D8FF">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="48" y="35" fill="#F0F9FF" font-family="'Segoe UI', Inter, sans-serif" font-size="17.5" font-weight="800">
+    LeetCode Algorithmic Problem Solving
+  </text>
+  <text x="378" y="35" fill="#00D8FF" font-family="Consolas, monospace" font-size="12">•  leetcode.com/u/raikerrr25</text>
+
+  <!-- CTA Pill -->
+  <rect x="706" y="18" width="168" height="32" rx="16" fill="#13183D" stroke="#A855F7" stroke-width="1.2"/>
+  <text x="790" y="38" text-anchor="middle" fill="#F0F9FF" font-family="'Segoe UI', Inter, sans-serif" font-size="12" font-weight="700">View LeetCode Profile ↗</text>
+
+  <!-- Direct Summary Cards -->
+  <rect x="32" y="62" width="265" height="64" rx="9" fill="#040714" stroke="#252B64"/>
+  <text x="48" y="86" fill="#00D8FF" font-family="Consolas, monospace" font-size="11" font-weight="700">QUESTIONS SOLVED &amp; SYNCED</text>
+  <text x="48" y="109" fill="#F0F9FF" font-family="'Segoe UI', Inter, sans-serif" font-size="14.5" font-weight="700">Active DSA Practice (@raikerrr25)</text>
+
+  <rect x="315" y="62" width="270" height="64" rx="9" fill="#040714" stroke="#252B64"/>
+  <text x="331" y="86" fill="#C084FC" font-family="Consolas, monospace" font-size="11" font-weight="700">PRIMARY LANGUAGE &amp; FOCUS</text>
+  <text x="331" y="109" fill="#F0F9FF" font-family="'Segoe UI', Inter, sans-serif" font-size="14.5" font-weight="700">JavaScript • Arrays, Strings &amp; Logic</text>
+
+  <rect x="603" y="62" width="271" height="64" rx="9" fill="#040714" stroke="#252B64"/>
+  <text x="619" y="86" fill="#38BDF8" font-family="Consolas, monospace" font-size="11" font-weight="700">GITHUB AUTO-SYNC PIPELINE</text>
+  <text x="619" y="109" fill="#F0F9FF" font-family="'Segoe UI', Inter, sans-serif" font-size="14.5" font-weight="700">LeetHub v2 → Solutions Repo</text>
+</svg>

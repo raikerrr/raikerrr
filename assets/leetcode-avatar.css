@@ -1,7 +1,0 @@
-svg { background-color: #060A1C !important; border: 1.5px solid #2E377A !important; border-radius: 14px !important; }
-text { fill: #E0F2FE !important; }
-#username-text { fill: #00D8FF !important; }
-#total-solved-text { fill: #C084FC !important; }
-#easy-solved-progress { stroke: #00D8FF !important; }
-#medium-solved-progress { stroke: #818CF8 !important; }
-#hard-solved-progress { stroke: #C084FC !important; }
