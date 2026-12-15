@@ -1,80 +1,96 @@
-<svg width="100%" height="290" viewBox="0 0 900 290" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="100%" height="295" viewBox="0 0 900 295" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="cin-hero-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#030806"/>
-      <stop offset="50%" stop-color="#081611"/>
-      <stop offset="100%" stop-color="#0D261D"/>
+    <linearGradient id="av-hero-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040714"/>
+      <stop offset="48%" stop-color="#0B112B"/>
+      <stop offset="100%" stop-color="#190E36"/>
     </linearGradient>
-    <radialGradient id="cin-emerald-orb" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0.28"/>
-      <stop offset="60%" stop-color="#059669" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#030806" stop-opacity="0"/>
+    <radialGradient id="av-cyan-nebula" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00D8FF" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#2563EB" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#040714" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="cin-gold-orb" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#030806" stop-opacity="0"/>
+    <radialGradient id="av-violet-nebula" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9333EA" stop-opacity="0.26"/>
+      <stop offset="65%" stop-color="#4C1D95" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#040714" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="cin-beam" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#030806" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#10B981" stop-opacity="0.9"/>
-      <stop offset="70%" stop-color="#F59E0B" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#030806" stop-opacity="0"/>
+    <linearGradient id="av-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#040714" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#00D8FF" stop-opacity="1"/>
+      <stop offset="72%" stop-color="#A855F7" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#040714" stop-opacity="0"/>
     </linearGradient>
-    <pattern id="cin-grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#10B981" stroke-width="0.5" stroke-opacity="0.1"/>
-      <circle cx="0" cy="0" r="0.9" fill="#34D399" fill-opacity="0.25"/>
+    <pattern id="av-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#38BDF8" stroke-width="0.5" stroke-opacity="0.1"/>
+      <circle cx="0" cy="0" r="1" fill="#C084FC" fill-opacity="0.3"/>
     </pattern>
-    <filter id="cin-glow" x="-25%" y="-25%" width="150%" height="150%">
-      <feGaussianBlur stdDeviation="4.5" result="blur"/>
+    <filter id="av-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
 
-  <rect width="900" height="290" rx="16" fill="url(#cin-hero-bg)" stroke="#14533C" stroke-width="1.5"/>
-  <rect width="900" height="290" rx="16" fill="url(#cin-grid)"/>
+  <rect width="900" height="295" rx="16" fill="url(#av-hero-bg)" stroke="#2E2A6E" stroke-width="1.5"/>
+  <rect width="900" height="295" rx="16" fill="url(#av-grid)"/>
 
-  <!-- Ambient Cinematic Lighting -->
-  <circle cx="720" cy="130" r="220" fill="url(#cin-emerald-orb)">
-    <animate attributeName="cx" values="720;670;720" dur="11s" repeatCount="indefinite"/>
+  <!-- Bioluminescent Pandora Nebulas -->
+  <circle cx="725" cy="135" r="230" fill="url(#av-cyan-nebula)">
+    <animate attributeName="cx" values="725;665;725" dur="10s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="160" cy="240" r="180" fill="url(#cin-gold-orb)"/>
+  <circle cx="220" cy="240" r="210" fill="url(#av-violet-nebula)">
+    <animate attributeName="cx" values="220;280;220" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Floating Bioluminescent Spores -->
+  <circle cx="620" cy="78" r="2" fill="#00D8FF" filter="url(#av-glow)">
+    <animate attributeName="cy" values="78;58;78" dur="4.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.9;0.2;0.9" dur="4.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="835" cy="220" r="2.2" fill="#C084FC" filter="url(#av-glow)">
+    <animate attributeName="cy" values="220;196;220" dur="5.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.85;0.25;0.85" dur="5.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="560" cy="248" r="1.8" fill="#38BDF8">
+    <animate attributeName="cy" values="248;230;248" dur="6s" repeatCount="indefinite"/>
+  </circle>
 
   <!-- Top Navbar Chrome -->
-  <path d="M 1 17 Q 1 1 17 1 L 883 1 Q 899 1 899 17 L 899 42 L 1 42 Z" fill="#050F0B" fill-opacity="0.85"/>
-  <line x1="0" y1="42" x2="900" y2="42" stroke="#14533C" stroke-width="1"/>
-  <circle cx="24" cy="21" r="4.5" fill="#EF4444" fill-opacity="0.85"/>
-  <circle cx="40" cy="21" r="4.5" fill="#F59E0B" fill-opacity="0.85"/>
-  <circle cx="56" cy="21" r="4.5" fill="#10B981" fill-opacity="0.85"/>
-  <text x="82" y="25" fill="#6EE7B7" font-family="Consolas, monospace" font-size="11.5" letter-spacing="1">raiker.vercel.app  //  DIGITAL ENGINEERING IDENTITY</text>
-  <rect x="716" y="10" width="162" height="22" rx="11" fill="#0D261D" stroke="#10B981" stroke-width="1"/>
-  <circle cx="731" cy="21" r="3.5" fill="#34D399">
+  <path d="M 1 17 Q 1 1 17 1 L 883 1 Q 899 1 899 17 L 899 42 L 1 42 Z" fill="#060A1C" fill-opacity="0.9"/>
+  <line x1="0" y1="42" x2="900" y2="42" stroke="#252B64" stroke-width="1"/>
+  <circle cx="24" cy="21" r="4.5" fill="#38BDF8"/>
+  <circle cx="40" cy="21" r="4.5" fill="#818CF8"/>
+  <circle cx="56" cy="21" r="4.5" fill="#C084FC"/>
+  <text x="82" y="25" fill="#7DD3FC" font-family="Consolas, monospace" font-size="11.5" letter-spacing="1">raiker.vercel.app  //  DIGITAL ENGINEERING IDENTITY</text>
+  <rect x="712" y="10" width="166" height="22" rx="11" fill="#13183D" stroke="#00D8FF" stroke-width="1"/>
+  <circle cx="727" cy="21" r="3.5" fill="#00D8FF" filter="url(#av-glow)">
     <animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"/>
   </circle>
-  <text x="742" y="25" fill="#ECFDF5" font-family="Consolas, monospace" font-size="10.5" font-weight="700">OPEN TO SDE ROLES</text>
+  <text x="738" y="25" fill="#F0F9FF" font-family="Consolas, monospace" font-size="10.5" font-weight="700">OPEN TO SDE ROLES</text>
 
-  <!-- Right Orbital Geometry -->
-  <g transform="translate(755, 162)">
-    <circle r="86" stroke="#10B981" stroke-width="0.9" stroke-opacity="0.28" stroke-dasharray="5 6"/>
-    <circle r="60" stroke="#F59E0B" stroke-width="0.9" stroke-opacity="0.35"/>
-    <circle r="32" fill="#0D261D" stroke="#34D399" stroke-width="1.2"/>
-    <circle r="5" fill="#ECFDF5"/>
+  <!-- Right Orbital Neural Core -->
+  <g transform="translate(755, 165)">
+    <circle r="88" stroke="#00D8FF" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="5 6"/>
+    <circle r="62" stroke="#A855F7" stroke-width="1" stroke-opacity="0.45"/>
+    <circle r="34" fill="#13183D" stroke="#38BDF8" stroke-width="1.3"/>
+    <circle r="5.5" fill="#F0F9FF" filter="url(#av-glow)"/>
     <g>
-      <circle cx="60" cy="0" r="4" fill="#F59E0B" filter="url(#cin-glow)"/>
-      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="15s" repeatCount="indefinite"/>
+      <circle cx="62" cy="0" r="4.2" fill="#C084FC" filter="url(#av-glow)"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="14s" repeatCount="indefinite"/>
     </g>
     <g>
-      <circle cx="-86" cy="0" r="3.5" fill="#34D399" filter="url(#cin-glow)"/>
-      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="22s" repeatCount="indefinite"/>
+      <circle cx="-88" cy="0" r="3.8" fill="#00D8FF" filter="url(#av-glow)"/>
+      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="21s" repeatCount="indefinite"/>
     </g>
   </g>
 
   <!-- Hero Copy -->
-  <text x="48" y="84" fill="#F59E0B" font-family="Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="2.5">BENGALURU, INDIA  •  ATRIA IT '26</text>
-  <text x="48" y="136" fill="#ECFDF5" font-family="'Segoe UI', Inter, sans-serif" font-size="42" font-weight="800" letter-spacing="0.4">Shashank N Raiker</text>
-  <text x="48" y="172" fill="#A7F3D0" font-family="'Segoe UI', Inter, sans-serif" font-size="16.5" font-weight="500">Full-Stack Software Engineer  |  AI &amp; RAG Systems  |  MERN &amp; Cloud</text>
+  <text x="48" y="84" fill="#C084FC" font-family="Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="2.5">BENGALURU, INDIA  •  ATRIA IT '26</text>
+  <text x="48" y="136" fill="#F0F9FF" font-family="'Segoe UI', Inter, sans-serif" font-size="42" font-weight="800" letter-spacing="0.4">Shashank N Raiker</text>
+  <text x="48" y="172" fill="#BAE6FD" font-family="'Segoe UI', Inter, sans-serif" font-size="16.5" font-weight="500">Full-Stack Software Engineer  |  AI &amp; RAG Systems  |  MERN &amp; Cloud</text>
 
-  <path d="M 48 194 L 590 194" stroke="url(#cin-beam)" stroke-width="2.5" stroke-linecap="round" filter="url(#cin-glow)"/>
+  <path d="M 48 195 L 595 195" stroke="url(#av-beam)" stroke-width="2.6" stroke-linecap="round" filter="url(#av-glow)"/>
 
-  <text x="48" y="228" fill="#34D399" font-family="Consolas, monospace" font-size="12.5">&gt; Architecting multi-tenant RAG pipelines, LMS platforms &amp; AI route engines.</text>
-  <text x="48" y="250" fill="#6EE7B7" font-family="Consolas, monospace" font-size="11.5" opacity="0.85">&gt; Ex-MERN Stack Developer Intern @ Festiva Moments  •  BE CS &amp; Design (8.8 CGPA)</text>
+  <text x="48" y="229" fill="#38BDF8" font-family="Consolas, monospace" font-size="12.5">&gt; Architecting multi-tenant RAG pipelines, LMS platforms &amp; AI route engines.</text>
+  <text x="48" y="252" fill="#D8B4FE" font-family="Consolas, monospace" font-size="11.5" opacity="0.9">&gt; Ex-MERN Stack Developer Intern @ Festiva Moments  •  BE CS &amp; Design (8.8 CGPA)</text>
 </svg>

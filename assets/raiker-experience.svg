@@ -1,27 +1,27 @@
 <svg width="100%" height="182" viewBox="0 0 900 182" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="900" height="182" rx="14" fill="#06120D" stroke="#14533C" stroke-width="1.3"/>
-  <rect x="0" y="0" width="6" height="182" rx="3" fill="#F59E0B"/>
+  <rect width="900" height="182" rx="14" fill="#080D24" stroke="#2E377A" stroke-width="1.3"/>
+  <rect x="0" y="0" width="6" height="182" rx="3" fill="#A855F7"/>
 
-  <circle cx="34" cy="36" r="6" fill="#F59E0B">
+  <circle cx="34" cy="36" r="6" fill="#C084FC">
     <animate attributeName="r" values="5;7;5" dur="2.6s" repeatCount="indefinite"/>
   </circle>
-  <text x="52" y="40" fill="#ECFDF5" font-family="'Segoe UI', Inter, sans-serif" font-size="17" font-weight="800">MERN Stack Developer Intern</text>
-  <text x="294" y="40" fill="#F59E0B" font-family="'Segoe UI', Inter, sans-serif" font-size="15.5" font-weight="700">@ Festiva Moments</text>
-  <rect x="734" y="21" width="140" height="24" rx="12" fill="#0D261D" stroke="#14533C"/>
-  <text x="804" y="37" text-anchor="middle" fill="#6EE7B7" font-family="Consolas, monospace" font-size="11">BENGALURU • INTERN</text>
+  <text x="52" y="40" fill="#F0F9FF" font-family="'Segoe UI', Inter, sans-serif" font-size="17" font-weight="800">MERN Stack Developer Intern</text>
+  <text x="294" y="40" fill="#C084FC" font-family="'Segoe UI', Inter, sans-serif" font-size="15.5" font-weight="700">@ Festiva Moments</text>
+  <rect x="734" y="21" width="140" height="24" rx="12" fill="#13183D" stroke="#2E377A"/>
+  <text x="804" y="37" text-anchor="middle" fill="#7DD3FC" font-family="Consolas, monospace" font-size="11">BENGALURU • INTERN</text>
 
-  <text x="52" y="72" fill="#A7F3D0" font-family="'Segoe UI', Inter, sans-serif" font-size="13">
+  <text x="52" y="72" fill="#BAE6FD" font-family="'Segoe UI', Inter, sans-serif" font-size="13">
     • Engineered and maintained scalable RESTful APIs using Node.js and Express.js for a Learning Management System (LMS).
   </text>
-  <text x="52" y="96" fill="#A7F3D0" font-family="'Segoe UI', Inter, sans-serif" font-size="13">
+  <text x="52" y="96" fill="#BAE6FD" font-family="'Segoe UI', Inter, sans-serif" font-size="13">
     • Designed MongoDB collections, normalized course/task schemas, and optimized backend data workflows.
   </text>
-  <text x="52" y="120" fill="#A7F3D0" font-family="'Segoe UI', Inter, sans-serif" font-size="13">
+  <text x="52" y="120" fill="#BAE6FD" font-family="'Segoe UI', Inter, sans-serif" font-size="13">
     • Built responsive frontend interfaces in React.js and collaborated on end-to-end feature integration.
   </text>
 
-  <rect x="52" y="140" width="76" height="22" rx="6" fill="#0D261D" stroke="#14533C"/><text x="90" y="155" text-anchor="middle" fill="#ECFDF5" font-family="Consolas, monospace" font-size="10.5">MongoDB</text>
-  <rect x="136" y="140" width="82" height="22" rx="6" fill="#0D261D" stroke="#14533C"/><text x="177" y="155" text-anchor="middle" fill="#ECFDF5" font-family="Consolas, monospace" font-size="10.5">Express.js</text>
-  <rect x="226" y="140" width="78" height="22" rx="6" fill="#0D261D" stroke="#14533C"/><text x="265" y="155" text-anchor="middle" fill="#ECFDF5" font-family="Consolas, monospace" font-size="10.5">React.js</text>
-  <rect x="312" y="140" width="74" height="22" rx="6" fill="#0D261D" stroke="#14533C"/><text x="349" y="155" text-anchor="middle" fill="#ECFDF5" font-family="Consolas, monospace" font-size="10.5">Node.js</text>
+  <rect x="52" y="140" width="76" height="22" rx="6" fill="#13183D" stroke="#2E377A"/><text x="90" y="155" text-anchor="middle" fill="#F0F9FF" font-family="Consolas, monospace" font-size="10.5">MongoDB</text>
+  <rect x="136" y="140" width="82" height="22" rx="6" fill="#13183D" stroke="#2E377A"/><text x="177" y="155" text-anchor="middle" fill="#F0F9FF" font-family="Consolas, monospace" font-size="10.5">Express.js</text>
+  <rect x="226" y="140" width="78" height="22" rx="6" fill="#13183D" stroke="#2E377A"/><text x="265" y="155" text-anchor="middle" fill="#F0F9FF" font-family="Consolas, monospace" font-size="10.5">React.js</text>
+  <rect x="312" y="140" width="74" height="22" rx="6" fill="#13183D" stroke="#2E377A"/><text x="349" y="155" text-anchor="middle" fill="#F0F9FF" font-family="Consolas, monospace" font-size="10.5">Node.js</text>
 </svg>

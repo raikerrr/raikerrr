@@ -5,10 +5,10 @@
 </div>
 
 <p align="center">
-  <a href="https://raiker.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-raiker.vercel.app-081611?style=for-the-badge&logo=vercel&logoColor=34D399&color=14533C" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/raikerrr"><img src="https://img.shields.io/badge/LinkedIn-in%2Fraikerrr-081C28?style=for-the-badge&logo=linkedin&logoColor=38BDF8&color=0A66C2" alt="LinkedIn" /></a>
-  <a href="https://github.com/raikerrr"><img src="https://img.shields.io/badge/GitHub-raikerrr-081611?style=for-the-badge&logo=github&logoColor=F59E0B&color=14533C" alt="GitHub" /></a>
-  <a href="mailto:askraiker@gmail.com"><img src="https://img.shields.io/badge/Email-askraiker%40gmail.com-081611?style=for-the-badge&logo=gmail&logoColor=34D399&color=14533C" alt="Email" /></a>
+  <a href="https://raiker.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-raiker.vercel.app-0B112B?style=for-the-badge&logo=vercel&logoColor=00D8FF&color=2E377A" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/raikerrr"><img src="https://img.shields.io/badge/LinkedIn-in%2Fraikerrr-0B112B?style=for-the-badge&logo=linkedin&logoColor=38BDF8&color=1D4ED8" alt="LinkedIn" /></a>
+  <a href="https://github.com/raikerrr"><img src="https://img.shields.io/badge/GitHub-raikerrr-0B112B?style=for-the-badge&logo=github&logoColor=C084FC&color=4C1D95" alt="GitHub" /></a>
+  <a href="mailto:askraiker@gmail.com"><img src="https://img.shields.io/badge/Email-askraiker%40gmail.com-0B112B?style=for-the-badge&logo=gmail&logoColor=00D8FF&color=2E377A" alt="Email" /></a>
 </p>
 
 <div align="center">
@@ -45,8 +45,8 @@
   </a>
 </div>
 <p align="center">
-  <a href="https://enterprise-rag-saas.vercel.app/"><img src="https://img.shields.io/badge/CortexRAG-Live_Deployment-081611?style=flat-square&logo=vercel&logoColor=F59E0B&color=14533C" alt="CortexRAG Live" /></a>
-  <a href="https://github.com/raikerrr/enterprise-rag-saas"><img src="https://img.shields.io/badge/CortexRAG-Source_Code-081611?style=flat-square&logo=github&logoColor=34D399&color=0D261D" alt="CortexRAG Repo" /></a>
+  <a href="https://enterprise-rag-saas.vercel.app/"><img src="https://img.shields.io/badge/CortexRAG-Live_Deployment-0B112B?style=flat-square&logo=vercel&logoColor=00D8FF&color=1D4ED8" alt="CortexRAG Live" /></a>
+  <a href="https://github.com/raikerrr/enterprise-rag-saas"><img src="https://img.shields.io/badge/CortexRAG-Source_Code-0B112B?style=flat-square&logo=github&logoColor=C084FC&color=2E377A" alt="CortexRAG Repo" /></a>
 </p>
 
 <br/>
@@ -57,8 +57,8 @@
   </a>
 </div>
 <p align="center">
-  <a href="https://raikerlms.vercel.app/"><img src="https://img.shields.io/badge/LMS_Project-Live_Deployment-081611?style=flat-square&logo=vercel&logoColor=F59E0B&color=14533C" alt="LMS Live" /></a>
-  <a href="https://github.com/raikerrr/LMS-PROJECT"><img src="https://img.shields.io/badge/LMS_Project-Source_Code-081611?style=flat-square&logo=github&logoColor=34D399&color=0D261D" alt="LMS Repo" /></a>
+  <a href="https://raikerlms.vercel.app/"><img src="https://img.shields.io/badge/LMS_Project-Live_Deployment-0B112B?style=flat-square&logo=vercel&logoColor=00D8FF&color=4C1D95" alt="LMS Live" /></a>
+  <a href="https://github.com/raikerrr/LMS-PROJECT"><img src="https://img.shields.io/badge/LMS_Project-Source_Code-0B112B?style=flat-square&logo=github&logoColor=C084FC&color=2E377A" alt="LMS Repo" /></a>
 </p>
 
 <br/>
@@ -69,8 +69,8 @@
   </a>
 </div>
 <p align="center">
-  <a href="https://scenic-stops.vercel.app/"><img src="https://img.shields.io/badge/ScenicStops-Live_Deployment-081611?style=flat-square&logo=vercel&logoColor=F59E0B&color=14533C" alt="ScenicStops Live" /></a>
-  <a href="https://github.com/raikerrr/SCENIC-STOPS"><img src="https://img.shields.io/badge/ScenicStops-Source_Code-081611?style=flat-square&logo=github&logoColor=34D399&color=0D261D" alt="ScenicStops Repo" /></a>
+  <a href="https://scenic-stops.vercel.app/"><img src="https://img.shields.io/badge/ScenicStops-Live_Deployment-0B112B?style=flat-square&logo=vercel&logoColor=00D8FF&color=1D4ED8" alt="ScenicStops Live" /></a>
+  <a href="https://github.com/raikerrr/SCENIC-STOPS"><img src="https://img.shields.io/badge/ScenicStops-Source_Code-0B112B?style=flat-square&logo=github&logoColor=C084FC&color=2E377A" alt="ScenicStops Repo" /></a>
 </p>
 
 <br/>
@@ -81,8 +81,8 @@
   </a>
 </div>
 <p align="center">
-  <a href="https://raiker.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-081611?style=flat-square&logo=vercel&logoColor=F59E0B&color=14533C" alt="Portfolio Live" /></a>
-  <a href="https://github.com/raikerrr/raiker-portfolio-main"><img src="https://img.shields.io/badge/Portfolio-Source_Code-081611?style=flat-square&logo=github&logoColor=34D399&color=0D261D" alt="Portfolio Repo" /></a>
+  <a href="https://raiker.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-0B112B?style=flat-square&logo=vercel&logoColor=00D8FF&color=4C1D95" alt="Portfolio Live" /></a>
+  <a href="https://github.com/raikerrr/raiker-portfolio-main"><img src="https://img.shields.io/badge/Portfolio-Source_Code-0B112B?style=flat-square&logo=github&logoColor=C084FC&color=2E377A" alt="Portfolio Repo" /></a>
 </p>
 
 <div align="center">
@@ -122,7 +122,7 @@
 ### GitHub Activity & Contributions
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/raikerrr/raikerrr/output/github-contribution-grid-snake-dark.svg?v=3" alt="Shashank N Raiker Contribution Activity" width="100%" />
+  <img src="https://raw.githubusercontent.com/raikerrr/raikerrr/output/github-contribution-grid-snake-dark.svg?v=4" alt="Shashank N Raiker Contribution Activity" width="100%" />
 </div>
 
 <br/>
