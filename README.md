@@ -119,6 +119,20 @@
   <img src="./assets/raiker-divider.svg" alt="" width="100%" />
 </div>
 
+### Algorithmic Problem Solving (Live LeetCode)
+
+<div align="center">
+  <a href="https://leetcode.com/u/raikerrr/">
+    <img src="./assets/raiker-leetcode-header.svg" alt="Real-Time LeetCode Telemetry" width="100%" />
+    <br/><br/>
+    <img src="https://leetcard.jacoblin.cool/raikerrr?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=1&radius=12" alt="Shashank N Raiker Live LeetCode Stats" width="88%" />
+  </a>
+</div>
+
+<div align="center">
+  <img src="./assets/raiker-divider.svg" alt="" width="100%" />
+</div>
+
 ### GitHub Activity & Contributions
 
 <div align="center">
